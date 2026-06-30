@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Thanh toán</title>
+
+<style>
+body{
+    font-family:Arial,sans-serif;
+    background:#f5f5f5;
+    text-align:center;
+    padding:20px;
+}
+
+.box{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    max-width:500px;
+    margin:auto;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+img{
+    width:280px;
+    border-radius:10px;
+}
+
+h1{
+    color:#0066ff;
+}
+
+.stk{
+    font-size:35px;
+    color:#00cc66;
+    font-weight:bold;
+}
+
+button{
+    background:#0066ff;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    font-size:18px;
+    margin-top:15px;
+}
+
+.note{
+    color:#ff9900;
+    font-weight:bold;
+    margin-top:25px;
+    font-size:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>💳 Thanh toán</h1>
+
+<p class="note">👉 Chuyển khoản vào tài khoản dưới đây 👇</p>
+
+<img src="qr.jpg">
+
+<h2>Chủ tài khoản</h2>
+
+<h2>NGUYEN TUAN ANH</h2>
+
+<h2>Số tài khoản</h2>
+
+<div class="stk">0984120028</div>
+
+<h3>Ngân hàng: MB Bank</h3>
+
+<button onclick="navigator.clipboard.writeText('0984120028');alert('Đã sao chép số tài khoản!')">
+📋 Sao chép số tài khoản
+</button>
+
+<p class="note">
+⚠️ Sau khi chuyển khoản, vui lòng chụp bill chuyển khoản.<br><br>
+
+📌 Mua gói mấy ngày thì chuyển đúng số tiền của gói đó.<br><br>
+
+📱 Gửi bill qua Zalo/SĐT: <b>0888102383</b> để nhận sản phẩm.
+</p>
+
+</div>
+
+</body>
+</html>
